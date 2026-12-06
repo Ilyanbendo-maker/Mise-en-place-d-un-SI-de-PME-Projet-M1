@@ -103,7 +103,7 @@ Une cellule vide indique une absence d'implication directe sur la brique.
 | Gestion de parc Windows (WSUS) | | R/A | | C | | | | |
 | VPN | | C | | C | C | | R/A | C |
 | Bastion | | R/A | | | | C | R/A | C |
-| Proxy LAN | | C | R/A | C | | | | C |
+| Proxy LAN (SSL Bumping) | | C | R/A | C | | | | C |
 | Reverse proxy / WAF | C | | | C | R/A | | | |
 | Sécurité (SIEM, EDR, EPP) | R/A | | C | | | R/A | C | C |
 | Sauvegardes (Veeam) | | C | | C | | R/A | | |
